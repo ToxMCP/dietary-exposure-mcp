@@ -7,10 +7,29 @@
 [![Status](https://img.shields.io/badge/Status-Screening%20Only-D97706)](./docs/release_readiness.md)
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 
-> Part of the **[ToxMCP suite](https://github.com/ToxMCP/toxmcp)**
+**Dietary Exposure MCP helps safety assessors estimate intake of contaminants and pesticide residues from food.** Ask an AI assistant to compare population groups, identify which foods contribute most, and review short-term and long-term exposure separately.
 
-**MCP server for food-mediated oral exposure screening, governed contaminant and pesticide review, and version-pinned dietary evidence handoffs.**
-It turns commodity residue assumptions, governed food-consumption profiles, survey-derived distributions, and monitoring-review evidence into auditable dietary intake summaries, legal-enforcement signals, and PBPK-ready oral dose exports without taking over PBPK execution, final regulatory decisions, or proprietary adapter execution.
+Trace each estimate to the concentration, food consumption and body weight used. Pass oral doses to [PBPK MCP](https://github.com/ToxMCP/pbpk-mcp) to explore internal exposure.
+
+[Quick start](#quick-start) · [Population profiles](./docs/population_profile_guide.md) · [ToxMCP suite](https://github.com/ToxMCP/toxmcp)
+
+<details>
+<summary>Why does the main source of exposure switch from apples to milk?</summary>
+
+A monitoring team can follow up on one food first. In this **fictional example**, apples contain twice the concentration of the same contaminant as milk (20 versus 10 µg/kg). Should the team start with apples?
+
+| Illustrative profile | Apples per day | Milk per day | Larger share of intake |
+| --- | ---: | ---: | --- |
+| Adult, 70 kg | 180 g | 220 g | Apples, 62% |
+| Child, 15 kg | 120 g | 300 g | Milk, 56% |
+
+**Milk contributes more for the child.** The child consumes 2.5 times as much milk as apples by weight. Across these two foods, the child’s estimated daily intake per kilogram of body weight is **4.3 times** the adult’s.
+
+For a review focused on children, check the milk data first. Replace the [illustrative consumption profiles](./defaults/v1/consumption_profiles.json) and fictional concentrations with relevant survey data and measurements before drawing conclusions.
+
+</details>
+
+At [in4R](https://www.in4r.ai/services/next-generation-risk-assessment), [Ivo Djidrovski, PhD](https://www.in4r.ai/founder) helps food safety teams decide which consumption and monitoring data to investigate first.
 
 ## Architecture
 
