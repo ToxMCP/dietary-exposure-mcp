@@ -1,7 +1,7 @@
 {
   "handoff_packet": {
     "schema_version": "v1",
-    "packet_id": "scientific-follow-up-owner-0e5a19340188",
+    "packet_id": "scientific-follow-up-owner-c8298bb880a1",
     "overall_status": "pass",
     "target_profile": {
       "profile_id": "mercury_internal_review",
@@ -12,9 +12,9 @@
         "This profile supports review-oriented mercury source lookup and documentation without implying a native mercury submission engine."
       ]
     },
-    "source_board_id": "scientific-follow-up-board-73ace6a05aef",
-    "source_bundle_id": "scientific-follow-up-7e376b2f120f",
-    "source_dossier_id": "contaminant-monitoring-review-dossier-3b08464827a0",
+    "source_board_id": "scientific-follow-up-board-86aeeefffdef",
+    "source_bundle_id": "scientific-follow-up-d3e7e037f2fd",
+    "source_dossier_id": "contaminant-monitoring-review-dossier-428cc345581f",
     "source_dossier_status": "open",
     "source_workflow": "contaminant_monitoring_review_dossier",
     "bundle_profile": "internal_review",

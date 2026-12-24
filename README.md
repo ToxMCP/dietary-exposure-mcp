@@ -92,18 +92,17 @@ For the suite-level routing view, see [docs/suite_integration.md](./docs/suite_i
 
 ## MCP v2 pilot
 
-The current source branch prepares **v0.2.0**, using stable Python MCP SDK
-2.2.0. Modern hosts gain discovery, stateless HTTP and private catalog caching;
+Version 0.2.0 moved to the stable Python MCP SDK 2.2.0. Modern hosts gain discovery, stateless HTTP and private catalog caching;
 legacy MCP hosts keep their existing stdio commands and HTTP endpoint.
 The scientific tool surface remains the same. Python applications embedding
 the SDK must adapt to `MCPServer` and snake_case result attributes.
 
-This candidate is separate from the released v0.1.1 installation below.
+Version 0.2.1 is a dependency security patch to that release.
 See the [migration decision](docs/adr/0008-stable-mcp-v2-pilot.md) and
-[candidate notes](docs/releases/v0.2.0.md). The full MCP Apps and multi-round-trip
+[v0.2.0 notes](docs/releases/v0.2.0.md). The full MCP Apps and multi-round-trip
 workflow features are separate future work.
 
-## What's in v0.1.1
+## What's in v0.2.1
 
 - Deterministic point-estimate dietary intake scenarios with acute, chronic, and bounded summary support
 - Governed raw-survey ingestion plus survey distribution summaries and cohort-bootstrap probabilistic intake support
@@ -120,7 +119,7 @@ The release ships schemas, examples, governed defaults, source records,
 reference values, consumption profiles, legal and method registries, benchmark
 fixtures, and validation dossiers. Counts are intentionally not duplicated in
 this README: the machine-readable source of truth is
-[release metadata](./docs/releases/v0.1.1.release_metadata.json), with readiness
+[release metadata](./docs/releases/v0.2.1.release_metadata.json), with readiness
 and validation evidence under [docs/releases/](./docs/releases/).
 
 ## Why this project exists
@@ -158,8 +157,8 @@ Current validation artifacts report:
 
 See:
 
-- [docs/releases/v0.1.1.release_metadata.json](./docs/releases/v0.1.1.release_metadata.json)
-- [docs/releases/v0.1.1.validation_dossier.json](./docs/releases/v0.1.1.validation_dossier.json)
+- [docs/releases/v0.2.1.release_metadata.json](./docs/releases/v0.2.1.release_metadata.json)
+- [docs/releases/v0.2.1.validation_dossier.json](./docs/releases/v0.2.1.validation_dossier.json)
 - [docs/release_readiness.md](./docs/release_readiness.md)
 
 ## Quick start
@@ -167,15 +166,15 @@ See:
 Download the complete GitHub release, verify it, and install the wheel:
 
 ```bash
-mkdir dietary-mcp-v0.1.1
-cd dietary-mcp-v0.1.1
-gh release download v0.1.1 --repo ToxMCP/dietary-exposure-mcp
+mkdir dietary-mcp-v0.2.1
+cd dietary-mcp-v0.2.1
+gh release download v0.2.1 --repo ToxMCP/dietary-exposure-mcp
 shasum -a 256 -c SHA256SUMS
-uv tool install ./dietary_mcp-0.1.1-py3-none-any.whl
+uv tool install ./dietary_mcp-0.2.1-py3-none-any.whl
 dietary-mcp
 ```
 
-The wheel reports package version `0.1.1` and is distributed through this
+The wheel reports package version `0.2.1` and is distributed through this
 GitHub release. It is not published to PyPI.
 
 Or run from a source checkout:
@@ -191,7 +190,7 @@ uv run dietary-mcp
 
 Artifact generation is an explicit release-maintenance step; MCP server startup validates and serves the packaged/runtime assets without regenerating checkout files.
 The HTTP entrypoint remains loopback-only and fail-closed unless an operator
-deliberately configures an authenticated gateway. `v0.1.1` support is centered
+deliberately configures an authenticated gateway. `v0.2.1` support is centered
 on local stdio operation.
 
 Optional public-seed generation:
@@ -214,7 +213,7 @@ uv run --with xlrd dietary-mcp-generate-public-seeds --workbook /path/to/gems_fo
 ## Release status and intended use
 
 > [!IMPORTANT]
-> **Release status:** `v0.1.1` is a maintenance patch to the first stable `v0.1.0` GitHub software release of
+> **Release status:** `v0.2.1` is a maintenance patch to the `v0.2.0` GitHub software release of
 > Dietary Exposure MCP. It is an early `0.x` release intended for screening and
 > governed evidence handoff only. All automated release gates pass. The
 > OpenFoodTox 3.0 migration is complete, but its 2,417 bulk records remain
@@ -224,10 +223,10 @@ uv run --with xlrd dietary-mcp-generate-public-seeds --workbook /path/to/gems_fo
 > packaged software baseline; it is not scientific validation, a safety
 > conclusion, regulatory approval, or regulator acceptance.
 
-Use `v0.1.1` to build reproducible screening calculations, inspect assumptions,
+Use `v0.2.1` to build reproducible screening calculations, inspect assumptions,
 and prepare governed evidence handoffs. Do not use an output by itself to make
 a legal, clinical, safety, regulatory, or market-access decision. Start with the
-[release notes](./docs/releases/v0.1.1.md),
+[release notes](./docs/releases/v0.2.1.md),
 [limitations and intended use](./docs/applicability_limits.md), and
 [release readiness](./docs/release_readiness.md).
 
@@ -235,7 +234,7 @@ a legal, clinical, safety, regulatory, or market-access decision. Start with the
 
 | Area | What the limitation means | What users should do |
 | --- | --- | --- |
-| Software release status | `v0.1.1` updates the first stable `v0.1.0` packaged software baseline and remains an early `0.x` release. “Stable” does not mean scientifically validated, regulator-approved, or interface-frozen. | Pin the exact version, preserve its evidence packet, and review release notes before upgrading. |
+| Software release status | `v0.2.1` updates the first stable `v0.1.0` packaged software baseline and remains an early `0.x` release. “Stable” does not mean scientifically validated, regulator-approved, or interface-frozen. | Pin the exact version, preserve its evidence packet, and review release notes before upgrading. |
 | OpenFoodTox bulk review | The OpenFoodTox 3.0 migration is complete, but all 2,417 bulk records remain `review_required`; successful migration does not make them curated or approved. | Preserve the review state and require qualified review before controlled downstream use. |
 | Scientific promotion | The [project-owner attestation](./docs/reviews/openfoodtox-3-owner-attestation-2026-07-22.md) accepts the 16-record high-impact report for governed screening. It is not independent signoff, and the scientific promotion gate remains open. | Obtain positive independent signoff for the exact packet and canonical hash before claiming scientific promotion. |
 | Source currency | Reference values, MRLs, legal limits, and guidance can change after the pinned snapshots shipped here. | Confirm decision-relevant values against the current primary authority source. |
@@ -243,7 +242,7 @@ a legal, clinical, safety, regulatory, or market-access decision. Start with the
 | Model scope | The runtime is deterministic-first. Its survey, bootstrap, and uncertainty lanes are bounded support workflows, not a universal population model. | Use a validated higher-tier model when the assessment requires one. |
 | External engines | The project does not execute or claim formal equivalence to proprietary PRIMo, DEEM, DietEx, PBPK, or submission-portal software. | Use the relevant external engine and retain its native evidence when equivalence matters. |
 | Input quality | Results are only as sound as residue, consumption, body-weight, processing, mapping, and censoring assumptions supplied or selected. | Review provenance, quality flags, assumptions, and limitation notes in every output. |
-| Deployment | `v0.1.1` support is local stdio. Streamable HTTP is loopback-only and fail-closed unless an operator supplies an authenticated gateway. | Do not expose the server directly to an untrusted network. |
+| Deployment | `v0.2.1` support is local stdio. Streamable HTTP is loopback-only and fail-closed unless an operator supplies an authenticated gateway. | Do not expose the server directly to an untrusted network. |
 | Data rights | Some third-party source material has separate attribution or redistribution terms. | Review [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) before redistribution or commercial packaging. |
 
 Workflow states such as `signed_off` close a configured review packet; they do

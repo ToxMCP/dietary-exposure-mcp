@@ -1,11 +1,11 @@
 {
   "schema_version": "v1",
-  "dossier_id": "trade-risk-review-dossier-b17fb7e17ccc",
+  "dossier_id": "trade-risk-review-dossier-b6e3a107e926",
   "bundle_profile": "internal_review",
   "dossier_status": "review_required",
   "review_bundle": {
     "schema_version": "v1",
-    "bundle_id": "trade-risk-review-bundle-a730d3eb45ea",
+    "bundle_id": "trade-risk-review-bundle-719f320e629d",
     "bundle_profile": "internal_review",
     "review_status": "review_required",
     "trade_report": {
@@ -506,17 +506,17 @@
     "dependencies": [
       {
         "name": "dietary-mcp",
-        "version": "0.2.0",
+        "version": "0.2.1",
         "role": "producer"
       },
       {
         "name": "dietary_evaluate_global_trade_risk",
-        "version": "0.2.0",
+        "version": "0.2.1",
         "role": "screening_workflow"
       },
       {
         "name": "dietary_export_trade_risk_review_bundle",
-        "version": "0.2.0",
+        "version": "0.2.1",
         "role": "review_bundle_workflow"
       }
     ],
@@ -539,11 +539,11 @@
   },
   "release_metadata": {
     "resource_uri": "release://metadata-report",
-    "release_version": "0.2.0",
+    "release_version": "0.2.1",
     "defaults_version": "v1",
-    "metadata_report_sha256": "de4e0afc6c33b98284f4fb4439b011d516436f5f004f915dcf55bbd7ef54116c",
+    "metadata_report_sha256": "5a9df71cf81a0161ee2c1039d679fcda03a2f97195a2ce684a2e6202245064c1",
     "artifact_hashes": {
-      "adapterManifest": "a148239f9ab02270c2fe50168eaf9bd1e5cd9fd80025c3049980747c2c51de01",
+      "adapterManifest": "3c9964f5f21bd4440ef00c38d3c6fd7d949fc5200c78f068c9075ffc317e41bb",
       "adapterTemplateManifest": "09014010cff3deaa33416af7b4e201e6ad4f0b5ae2d29b052780e8a9af9e03ad",
       "adapterWalkthroughManifest": "20f13f27a8fa3b89fd893bfe00c002df930b9ff4ed9b24946360dc0a9470b0a4",
       "referenceValuesManifest": "7501ac47953fff435c5fc7141107195ae375cc3d5c8ea558749b477d565ced41",
@@ -720,7 +720,7 @@
     {
       "role": "release_metadata_report",
       "uri": "release://metadata-report",
-      "sha256": "de4e0afc6c33b98284f4fb4439b011d516436f5f004f915dcf55bbd7ef54116c",
+      "sha256": "5a9df71cf81a0161ee2c1039d679fcda03a2f97195a2ce684a2e6202245064c1",
       "description": "Release metadata report used to pin versioned artifact hashes for this trade-risk review dossier.",
       "confidentiality_tag": "confidential",
       "sanitisation_state": "retained"

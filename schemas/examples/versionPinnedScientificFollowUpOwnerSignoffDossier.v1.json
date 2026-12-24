@@ -1,15 +1,15 @@
 {
   "schema_version": "v1",
-  "dossier_id": "scientific-follow-up-owner-signoff-dossier-8d451082e8a5",
+  "dossier_id": "scientific-follow-up-owner-signoff-dossier-54d11502e5d9",
   "bundle_profile": "internal_review",
   "dossier_status": "open",
   "source_workflow": "contaminant_monitoring_review_dossier",
-  "source_dossier_id": "contaminant-monitoring-review-dossier-3b08464827a0",
+  "source_dossier_id": "contaminant-monitoring-review-dossier-428cc345581f",
   "source_dossier_status": "open",
-  "source_bundle_id": "scientific-follow-up-7e376b2f120f",
+  "source_bundle_id": "scientific-follow-up-d3e7e037f2fd",
   "signoff_packet": {
     "schema_version": "v1",
-    "packet_id": "scientific-follow-up-owner-signoff-45bc36da5f57",
+    "packet_id": "scientific-follow-up-owner-signoff-c01faee96c42",
     "overall_signoff_status": "open",
     "reviewer_id": "example.scientific.owner",
     "reviewer_role": "scientific_reviewer",
@@ -23,11 +23,11 @@
         "This profile supports review-oriented mercury source lookup and documentation without implying a native mercury submission engine."
       ]
     },
-    "source_remediation_packet_id": "scientific-follow-up-remediation-71e3694df664",
-    "source_handoff_packet_id": "scientific-follow-up-owner-0e5a19340188",
-    "source_board_id": "scientific-follow-up-board-73ace6a05aef",
-    "source_bundle_id": "scientific-follow-up-7e376b2f120f",
-    "source_dossier_id": "contaminant-monitoring-review-dossier-3b08464827a0",
+    "source_remediation_packet_id": "scientific-follow-up-remediation-4f66dc94cd62",
+    "source_handoff_packet_id": "scientific-follow-up-owner-c8298bb880a1",
+    "source_board_id": "scientific-follow-up-board-86aeeefffdef",
+    "source_bundle_id": "scientific-follow-up-d3e7e037f2fd",
+    "source_dossier_id": "contaminant-monitoring-review-dossier-428cc345581f",
     "source_dossier_status": "open",
     "source_workflow": "contaminant_monitoring_review_dossier",
     "bundle_profile": "internal_review",
@@ -529,11 +529,11 @@
   ],
   "release_metadata": {
     "resource_uri": "release://metadata-report",
-    "release_version": "0.2.0",
+    "release_version": "0.2.1",
     "defaults_version": "v1",
-    "metadata_report_sha256": "de4e0afc6c33b98284f4fb4439b011d516436f5f004f915dcf55bbd7ef54116c",
+    "metadata_report_sha256": "5a9df71cf81a0161ee2c1039d679fcda03a2f97195a2ce684a2e6202245064c1",
     "artifact_hashes": {
-      "adapterManifest": "a148239f9ab02270c2fe50168eaf9bd1e5cd9fd80025c3049980747c2c51de01",
+      "adapterManifest": "3c9964f5f21bd4440ef00c38d3c6fd7d949fc5200c78f068c9075ffc317e41bb",
       "adapterTemplateManifest": "09014010cff3deaa33416af7b4e201e6ad4f0b5ae2d29b052780e8a9af9e03ad",
       "adapterWalkthroughManifest": "20f13f27a8fa3b89fd893bfe00c002df930b9ff4ed9b24946360dc0a9470b0a4",
       "referenceValuesManifest": "7501ac47953fff435c5fc7141107195ae375cc3d5c8ea558749b477d565ced41",
@@ -702,23 +702,23 @@
     {
       "role": "release_metadata_report",
       "uri": "release://metadata-report",
-      "sha256": "de4e0afc6c33b98284f4fb4439b011d516436f5f004f915dcf55bbd7ef54116c",
+      "sha256": "5a9df71cf81a0161ee2c1039d679fcda03a2f97195a2ce684a2e6202245064c1",
       "description": "Release metadata report used to pin versioned artifact hashes for this owner-lane scientific follow-up signoff dossier.",
       "confidentiality_tag": "confidential",
       "sanitisation_state": "retained"
     },
     {
       "role": "source_dossier_payload",
-      "uri": "internal://scientific-follow-up-source-dossier/contaminant-monitoring-review-dossier-3b08464827a0",
-      "sha256": "50566ee3feb742f3199d464bf78de43484edf0c3ba1c6d6e2810ce9595a60e42",
+      "uri": "internal://scientific-follow-up-source-dossier/contaminant-monitoring-review-dossier-428cc345581f",
+      "sha256": "ed16ecdc0134cc44c2f9cd27ce328bed504864e9f2e6bae533d085c4194f37ba",
       "description": "Exact upstream source dossier payload fingerprint referenced by this owner-lane signoff dossier.",
       "confidentiality_tag": "confidential",
       "sanitisation_state": "retained"
     },
     {
       "role": "owner_signoff_packet_payload",
-      "uri": "internal://scientific-follow-up-owner-signoff-packet/scientific-follow-up-owner-signoff-45bc36da5f57",
-      "sha256": "54b9767dd92bc6489a1ed7f1409882704de62b565bac24cf0d78c0127dc8b088",
+      "uri": "internal://scientific-follow-up-owner-signoff-packet/scientific-follow-up-owner-signoff-c01faee96c42",
+      "sha256": "1cc9eaa804c4a9fa66e984bbc906df5ff7cc57dfe13635b3621995f20c6168af",
       "description": "Exact owner-lane signoff packet payload fingerprint captured by this dossier.",
       "confidentiality_tag": "confidential",
       "sanitisation_state": "retained"

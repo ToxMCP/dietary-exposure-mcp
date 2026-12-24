@@ -1,12 +1,12 @@
 {
   "source_dossier": {
     "schema_version": "v1",
-    "dossier_id": "contaminant-monitoring-review-dossier-3b08464827a0",
+    "dossier_id": "contaminant-monitoring-review-dossier-428cc345581f",
     "bundle_profile": "internal_review",
     "dossier_status": "open",
     "interpretation_bundle": {
       "schema_version": "v1",
-      "bundle_id": "contaminant-monitoring-bundle-5749b85c995d",
+      "bundle_id": "contaminant-monitoring-bundle-0b7dc07fe1a4",
       "bundle_profile": "internal_review",
       "contaminant_family": "mercury_food_contaminants",
       "jurisdiction": "eu",
@@ -962,27 +962,27 @@
       "dependencies": [
         {
           "name": "dietary-mcp",
-          "version": "0.2.0",
+          "version": "0.2.1",
           "role": "producer"
         },
         {
           "name": "dietary_check_contaminant_monitoring_import",
-          "version": "0.2.0",
+          "version": "0.2.1",
           "role": "check_workflow"
         },
         {
           "name": "dietary_lookup_occurrence_evidence",
-          "version": "0.2.0",
+          "version": "0.2.1",
           "role": "occurrence_evidence_workflow"
         },
         {
           "name": "dietary_lookup_analytical_method_evidence",
-          "version": "0.2.0",
+          "version": "0.2.1",
           "role": "analytical_method_evidence_workflow"
         },
         {
           "name": "mercury_food_contaminants",
-          "version": "0.2.0",
+          "version": "0.2.1",
           "role": "contaminant_family"
         }
       ],
@@ -1023,11 +1023,11 @@
     },
     "signoff_packet": {
       "schema_version": "v1",
-      "packet_id": "contaminant-monitoring-signoff-8bfae80c6ce7",
+      "packet_id": "contaminant-monitoring-signoff-2b904c4e2aff",
       "overall_signoff_status": "open",
       "reviewer_id": "example.contaminant.reviewer",
       "reviewer_role": "contaminant_monitoring_reviewer",
-      "source_bundle_id": "contaminant-monitoring-bundle-5749b85c995d",
+      "source_bundle_id": "contaminant-monitoring-bundle-0b7dc07fe1a4",
       "contaminant_family": "mercury_food_contaminants",
       "jurisdiction": "eu",
       "authority": null,
@@ -1512,7 +1512,7 @@
     },
     "release_metadata": {
       "resource_uri": "release://metadata-report",
-      "release_version": "0.2.0",
+      "release_version": "0.2.1",
       "defaults_version": "v1",
       "metadata_report_sha256": "example-release-metadata-sha256",
       "artifact_hashes": {
@@ -1837,7 +1837,7 @@
   },
   "signoff_packet": {
     "schema_version": "v1",
-    "packet_id": "scientific-follow-up-owner-signoff-45bc36da5f57",
+    "packet_id": "scientific-follow-up-owner-signoff-c01faee96c42",
     "overall_signoff_status": "open",
     "reviewer_id": "example.scientific.owner",
     "reviewer_role": "scientific_reviewer",
@@ -1851,11 +1851,11 @@
         "This profile supports review-oriented mercury source lookup and documentation without implying a native mercury submission engine."
       ]
     },
-    "source_remediation_packet_id": "scientific-follow-up-remediation-71e3694df664",
-    "source_handoff_packet_id": "scientific-follow-up-owner-0e5a19340188",
-    "source_board_id": "scientific-follow-up-board-73ace6a05aef",
-    "source_bundle_id": "scientific-follow-up-7e376b2f120f",
-    "source_dossier_id": "contaminant-monitoring-review-dossier-3b08464827a0",
+    "source_remediation_packet_id": "scientific-follow-up-remediation-4f66dc94cd62",
+    "source_handoff_packet_id": "scientific-follow-up-owner-c8298bb880a1",
+    "source_board_id": "scientific-follow-up-board-86aeeefffdef",
+    "source_bundle_id": "scientific-follow-up-d3e7e037f2fd",
+    "source_dossier_id": "contaminant-monitoring-review-dossier-428cc345581f",
     "source_dossier_status": "open",
     "source_workflow": "contaminant_monitoring_review_dossier",
     "bundle_profile": "internal_review",

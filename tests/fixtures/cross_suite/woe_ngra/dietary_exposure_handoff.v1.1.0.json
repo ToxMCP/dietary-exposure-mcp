@@ -1688,17 +1688,17 @@
               {
                 "name": "dietary-mcp",
                 "role": "producer",
-                "version": "0.2.0"
+                "version": "0.2.1"
               },
               {
                 "name": "point_estimate",
                 "role": "workflow",
-                "version": "0.2.0"
+                "version": "0.2.1"
               },
               {
                 "name": "reference_dietary",
                 "role": "model_family",
-                "version": "0.2.0"
+                "version": "0.2.1"
               }
             ],
             "dosing_regimen": {
@@ -1890,7 +1890,7 @@
             },
             "schema_version": "v1"
           },
-          "integrityHash": "sha256:8657fef44c3479065da9905e1d1e9398220e789e581f93c96bbe22d7e6a3935c",
+          "integrityHash": "sha256:9d71f54205e598dcb40cc3c18be69611a6cfb79efff3a3c6963245f848b7b0be",
           "objectType": "typedHandoffRef",
           "objectTypeRef": "PbpkExternalImportBundle",
           "producerModule": "dietary_exposure",
@@ -5196,17 +5196,17 @@
               {
                 "name": "dietary-mcp",
                 "role": "producer",
-                "version": "0.2.0"
+                "version": "0.2.1"
               },
               {
                 "name": "bounded_acute",
                 "role": "workflow",
-                "version": "0.2.0"
+                "version": "0.2.1"
               },
               {
                 "name": "reference_dietary",
                 "role": "model_family",
-                "version": "0.2.0"
+                "version": "0.2.1"
               }
             ],
             "dosing_regimen": {
@@ -5398,7 +5398,7 @@
             },
             "schema_version": "v1"
           },
-          "integrityHash": "sha256:338438e061ef5fc8b36a1335b9e87f297f25306844682f22da610a627440bd3e",
+          "integrityHash": "sha256:a93decd52b0652ad7c1dee7a8e2c12860cce3672eaf0160c59d72bee4b0bbebf",
           "objectType": "typedHandoffRef",
           "objectTypeRef": "PbpkExternalImportBundle",
           "producerModule": "dietary_exposure",

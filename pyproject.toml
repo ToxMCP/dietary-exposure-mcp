@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dietary-mcp"
-version = "0.2.0"
+version = "0.2.1"
 description = "Dietary MCP for deterministic food-residue to oral intake workflows"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -27,6 +27,8 @@ dependencies = [
   # mcp[cli] depends on Click. Keep the patched floor explicit so downstream
   # installs cannot resolve to PYSEC-2026-2132 / CVE-2026-7246 affected builds.
   "click>=8.3.3,<9.0",
+  # Transitive via mcp. Exclude CVE-2026-114603 and CVE-2026-126360.
+  "opentelemetry-api>=1.45.2,<2.0",
   "numpy>=2.0,<3.0",
   "pydantic>=2.8,<3.0",
   "scipy>=1.14,<2.0",
